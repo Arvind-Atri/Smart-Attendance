@@ -1,4 +1,5 @@
 
+streamlit  #frontend lib
 # utilities
 pandas 
 numpy
@@ -15,4 +16,6 @@ bcrypt  #hashing
 segno  #qr
 pillow  #image
 
-streamlit  #frontend lib
+
+librosa
+resemblyzer
